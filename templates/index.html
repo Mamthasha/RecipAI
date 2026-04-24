@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Finder</title>
+  <link rel="stylesheet" href="static/style.css" />
+</head>
+<body>
+
+<!-- ── Header ─────────────────────────────────────────────────────────── -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      🍽️ <span class="logo-text">Recipe Finder</span>
+    </div>
+    <div class="header-actions">
+      <button id="showLikedBtn" class="header-btn liked-btn">
+        ❤️ Saved <span class="badge" id="likedCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ── Main layout ─────────────────────────────────────────────────────── -->
+<main class="main-layout">
+
+  <!-- ── LEFT PANEL: Filters ──────────────────────────────────────────── -->
+  <aside class="filters-panel">
+
+    <!-- Diet filter -->
+    <section class="filter-section">
+      <h3 class="filter-title">Diet</h3>
+      <div id="dietFilter" class="toggle-group">
+        <button class="toggle-btn active-all" data-d="all">All</button>
+        <button class="toggle-btn" data-d="veg">🟢 Veg</button>
+        <button class="toggle-btn" data-d="eggetarian">🟡 Egg</button>
+        <button class="toggle-btn" data-d="non-veg">🔴 Non-Veg</button>
+      </div>
+    </section>
+
+    <!-- Meal type -->
+    <section class="filter-section">
+      <h3 class="filter-title">Meal Type</h3>
+      <select id="mealFilter" class="filter-select">
+        <option value="all">All Meals</option>
+        <option value="breakfast">Breakfast</option>
+        <option value="lunch">Lunch</option>
+        <option value="dinner">Dinner</option>
+        <option value="snack">Snack</option>
+        <option value="dessert">Dessert</option>
+      </select>
+    </section>
+
+    <!-- Key ingredient -->
+    <section class="filter-section">
+      <h3 class="filter-title">Must Include</h3>
+      <input id="keyIngInput" type="text" class="filter-input" placeholder="e.g. chicken, paneer…" />
+    </section>
+
+    <!-- Exclude ingredients -->
+    <section class="filter-section">
+      <h3 class="filter-title">Exclude Ingredients</h3>
+      <div class="input-row">
+        <input id="exclIn" type="text" class="filter-input" placeholder="e.g. onion, garlic…" />
+        <button id="exclAddBtn" class="icon-btn">+</button>
+      </div>
+      <div id="excltags" class="tag-wrap"></div>
+    </section>
+
+    <!-- Equipment exclusions -->
+    <section class="filter-section">
+      <h3 class="filter-title">I Don't Have</h3>
+      <div id="eqExclusions" class="eq-list">
+        <label class="eq-item">
+          <input type="checkbox" value="oven" /> Oven
+        </label>
+        <label class="eq-item">
+          <input type="checkbox" value="blender" /> Blender
+        </label>
+        <label class="eq-item">
+          <input type="checkbox" value="tawa" /> Tawa
+        </label>
+        <label class="eq-item">
+          <input type="checkbox" value="pressure cooker" /> Pressure Cooker
+        </label>
+      </div>
+    </section>
+
+    <!-- Frequently used -->
+    <section id="freqSection" class="filter-section" style="display:none">
+      <h3 class="filter-title">Frequently Used</h3>
+      <div id="freqList" class="freq-wrap"></div>
+    </section>
+
+  </aside>
+
+  <!-- ── CENTER PANEL: Ingredients ────────────────────────────────────── -->
+  <section class="ingredients-panel">
+
+    <div class="ing-panel-header">
+      <h2 class="panel-title">
+        Select Ingredients
+        <span class="sel-badge" id="selCount">0</span>
+      </h2>
+      <input id="ingSearch" type="text" class="ing-search" placeholder="🔍 Search ingredients…" />
+    </div>
+
+    <!-- Selected summary -->
+    <div id="selectedSummary" class="selected-summary" style="display:none">
+      <div class="sum-label">Selected:</div>
+      <div id="sumList" class="sum-list"></div>
+    </div>
+
+    <!-- Ingredient list -->
+    <div id="ingList" class="ing-list">
+      <div class="loading-ings">Loading ingredients…</div>
+    </div>
+
+    <!-- Custom ingredient -->
+    <div class="custom-ing-row">
+      <input id="customIn" type="text" class="filter-input" placeholder="Add custom ingredient…" />
+      <button id="addBtn" class="icon-btn">+</button>
+    </div>
+    <div id="ctags" class="tag-wrap"></div>
+
+    <!-- Action buttons -->
+    <div class="action-row">
+      <button id="findBtn" class="primary-btn">🍽️ Find Recipes</button>
+      <button id="clearBtn" class="ghost-btn">✕ Clear All</button>
+    </div>
+
+  </section>
+
+  <!-- ── RIGHT PANEL: Results ──────────────────────────────────────────── -->
+  <section class="results-panel">
+
+    <!-- Stats bar -->
+    <div id="statsBar" class="stats-bar" style="display:none">
+      <div class="stat-item">
+        <span class="stat-num" id="sTotal">0</span>
+        <span class="stat-lbl">Total</span>
+      </div>
+      <div class="stat-item perfect">
+        <span class="stat-num" id="sPerfect">0</span>
+        <span class="stat-lbl">Perfect</span>
+      </div>
+      <div class="stat-item almost">
+        <span class="stat-num" id="sAlmost">0</span>
+        <span class="stat-lbl">Almost</span>
+      </div>
+    </div>
+
+    <!-- Suggestions panel -->
+    <div id="missPanel" class="miss-panel" style="display:none">
+      <div class="miss-title">💡 Add one ingredient to unlock:</div>
+      <div id="missList" class="miss-list"></div>
+    </div>
+
+    <!-- Recipe cards grid -->
+    <div id="grid" class="recipe-grid">
+      <div class="empty-state">
+        <div class="ei">🥘</div>
+        <h3>Select your ingredients</h3>
+        <p>Tick what you have at home,<br/>then hit <em>Find Recipes</em>.</p>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+  RECIPE MODAL
+═══════════════════════════════════════════════════════════════════════ -->
+<div id="recipeModal" class="modal-overlay">
+  <div class="modal-box">
+
+    <div class="modal-header">
+      <div>
+        <h2 id="modalTitle" class="modal-title"></h2>
+        <div id="modalMeta" class="modal-meta"></div>
+      </div>
+      <button id="modalClose" class="modal-close">✕</button>
+    </div>
+
+    <div class="modal-actions">
+      <button id="modalLikeBtn" class="action-icon-btn">🤍</button>
+      <button id="shareWaBtn"   class="action-icon-btn">💬 WhatsApp</button>
+      <button id="shareMailBtn" class="action-icon-btn">📧 Email</button>
+    </div>
+
+    <!-- Recipe content -->
+    <div id="aiLoading" class="ai-loading">
+      <div class="spinner"></div>
+      <span>Generating recipe…</span>
+    </div>
+    <div id="recipeContent" class="recipe-content" style="display:none"></div>
+
+    <!-- Ask AI Button -->
+    <button id="askAiBtn" class="ask-ai-btn" style="display:none">
+      👩‍🍳 Ask Cooking AI
+    </button>
+
+    <!-- Chat Panel -->
+    <div id="chatPanel" class="chat-panel" style="display:none">
+
+      <div class="chat-panel-header">
+        <span>👩‍🍳 Recipe Finder AI — Cooking Assistant</span>
+        <button class="chat-close-btn" onclick="toggleChatPanel()">✕</button>
+      </div>
+
+      <div id="chatMessages" class="chat-messages"></div>
+
+      <div id="quickQuestions" class="quick-questions" style="display:none"></div>
+
+      <div class="chat-input-row">
+        <input
+          id="chatInput"
+          type="text"
+          class="chat-input"
+          placeholder="Ask anything about this recipe…"
+          autocomplete="off"
+        />
+        <button id="chatSendBtn" class="chat-send-btn">Send ➤</button>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+  LIKED MODAL
+═══════════════════════════════════════════════════════════════════════ -->
+<div id="likedModal" class="modal-overlay">
+  <div class="modal-box modal-box--sm">
+    <div class="modal-header">
+      <h2 class="modal-title">❤️ Saved Recipes</h2>
+      <button id="likedModalClose" class="modal-close">✕</button>
+    </div>
+    <div id="likedContent" class="liked-content"></div>
+  </div>
+</div>
+
+<script src="static/script.js"></script>
+</body>
+</html>

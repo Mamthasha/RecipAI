@@ -1,0 +1,2217 @@
+[
+  {
+    "name": "Dahi Bhalla Papdi Chaat",
+    "cuisine": "North Indian",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "carrot (grated)",
+      "green chutney (coriander & mint)",
+      "coriander leaves",
+      "cumin powder",
+      "curd",
+      "anardana powder (pomegranate seed powder)",
+      "chaat masala powder",
+      "boondi"
+    ]
+  },
+  {
+    "name": "Wheat Grass Shikanji (Wheat Grass Lemonade)",
+    "cuisine": "Indian",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "beverage",
+    "ingredients": [
+      "cumin powder",
+      "black salt",
+      "black pepper powder",
+      "lemon",
+      "wheat grass powder"
+    ]
+  },
+  {
+    "name": "Chole Masala (Dry Masala Chickpeas)",
+    "cuisine": "Punjabi",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "oil",
+      "cumin seeds",
+      "amchoor powder (dry mango powder)",
+      "chana masala powder",
+      "turmeric powder",
+      "salt",
+      "ginger paste",
+      "red chilli powder",
+      "kabuli chana (soaked and boiled)"
+    ]
+  },
+  {
+    "name": "Rajasthani Kachri Chutney",
+    "cuisine": "Rajasthani",
+    "time_mins": 18,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "kachri (wild cucumber)",
+      "cumin seeds",
+      "curd",
+      "dry red chillies",
+      "salt",
+      "garlic cloves",
+      "ghee"
+    ]
+  },
+  {
+    "name": "Fasting Potato Paneer Curry (Without Onion and Garlic)",
+    "cuisine": "North Indian",
+    "time_mins": 80,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "cumin powder",
+      "ginger (grated)",
+      "tomatoes",
+      "potatoes",
+      "paneer",
+      "red chilli powder",
+      "coriander powder",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Katachi Amti",
+    "cuisine": "Maharashtrian",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "chana dal water (lentil water)",
+      "oil",
+      "coriander leaves",
+      "cumin",
+      "black pepper",
+      "curry leaves",
+      "jaggery",
+      "salt"
+    ]
+  },
+  {
+    "name": "Khara Obbattu (Bread Stuffed With Spicy Potato Mixture)",
+    "cuisine": "Karnataka",
+    "time_mins": 75,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "curd",
+      "garlic cloves",
+      "coriander leaves",
+      "salt",
+      "wheat flour",
+      "ginger",
+      "red chilli powder",
+      "curry leaves",
+      "potatoes"
+    ]
+  },
+  {
+    "name": "Cauliflower Matar Bhurji",
+    "cuisine": "Indian",
+    "time_mins": 45,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "cauliflower",
+      "green peas (matar)",
+      "tomato",
+      "onion",
+      "turmeric powder",
+      "red chilli powder",
+      "ginger garlic paste",
+      "coriander leaves",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Kashmiri Style Paneer Masala",
+    "cuisine": "Kashmiri",
+    "time_mins": 35,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "cardamom pods",
+      "tomato puree",
+      "coriander leaves",
+      "paneer",
+      "kashmiri red chilli powder",
+      "bay leaves",
+      "salt"
+    ]
+  },
+  {
+    "name": "Aromatic Vegetable Pulao",
+    "cuisine": "Indian",
+    "time_mins": 50,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "rice",
+      "garam masala powder",
+      "green bell pepper (capsicum)",
+      "potato",
+      "tomato",
+      "coriander leaves",
+      "star anise",
+      "cardamom pods",
+      "red chilli powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Spicy Curd With Onions (Tadka Raita)",
+    "cuisine": "Indian",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "side dish",
+    "ingredients": [
+      "curd",
+      "cumin seeds",
+      "onion",
+      "carrot",
+      "green chilli",
+      "cucumber",
+      "coriander leaves",
+      "red chilli powder",
+      "salt",
+      "water",
+      "oil"
+    ]
+  },
+  {
+    "name": "Mustard Vegetable Curry",
+    "cuisine": "Indian",
+    "time_mins": 50,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "carrots",
+      "cumin seeds",
+      "garlic cloves",
+      "red chilli powder",
+      "turmeric powder",
+      "green peas",
+      "green beans",
+      "vegetable stock",
+      "salt",
+      "oil"
+    ]
+  },
+  {
+    "name": "One Pot Spicy Vegetable Pulao With Coconut Milk",
+    "cuisine": "Indian",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "cauliflower florets",
+      "cinnamon stick",
+      "cardamom pods",
+      "bay leaf",
+      "green beans",
+      "ginger",
+      "garlic cloves",
+      "ghee",
+      "coconut milk",
+      "rice",
+      "salt"
+    ]
+  },
+  {
+    "name": "Bengali Aloo Dum",
+    "cuisine": "Bengali",
+    "time_mins": 70,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "potatoes",
+      "tomato puree",
+      "yogurt",
+      "onion",
+      "ginger",
+      "green chilli",
+      "garlic",
+      "coriander powder",
+      "turmeric powder",
+      "red chilli powder",
+      "cinnamon",
+      "salt",
+      "oil"
+    ]
+  },
+  {
+    "name": "Hyderabad Soy Biryani With Vegetables and Spinach",
+    "cuisine": "Hyderabadi",
+    "time_mins": 90,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "basmati rice",
+      "mace (javitri)",
+      "ghee",
+      "almonds (badam)",
+      "tomato",
+      "coriander leaves",
+      "ajwain (carom seeds)",
+      "carrot",
+      "onion",
+      "cumin seeds",
+      "spinach (palak)",
+      "soy chunks"
+    ]
+  },
+  {
+    "name": "North Indian Pheni (Sevaiyan Kheer)",
+    "cuisine": "North Indian",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "dessert",
+    "ingredients": [
+      "raisins",
+      "pheni roll",
+      "sugar",
+      "milk",
+      "cashew nuts",
+      "ghee",
+      "almond meal (badam powder)"
+    ]
+  },
+  {
+    "name": "South Indian Papad Curry (Appalam Vathal Kuzhambu)",
+    "cuisine": "Tamil Nadu",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "tamarind",
+      "sesame oil",
+      "mustard",
+      "dry red chilli",
+      "curry leaves",
+      "gram lentils",
+      "papad (urad dal)",
+      "asafoetida",
+      "turmeric powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Moong Dal Khichdi For Babies and Toddlers",
+    "cuisine": "Indian",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "rice",
+      "yellow moong dal (split)",
+      "carrot",
+      "green beans",
+      "ghee",
+      "cumin seeds",
+      "asafoetida (hing)",
+      "salt"
+    ]
+  },
+  {
+    "name": "Dahi Wale Aloo (Indian Yogurt-Based Potato Curry)",
+    "cuisine": "North Indian",
+    "time_mins": 55,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "potatoes",
+      "curd (yogurt)",
+      "turmeric powder",
+      "garlic",
+      "ginger",
+      "red chilli powder",
+      "gram flour (besan)",
+      "cumin seeds",
+      "asafoetida (hing)",
+      "coriander leaves",
+      "salt"
+    ]
+  },
+  {
+    "name": "Vegetable Fried Brown Rice",
+    "cuisine": "Chinese",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "brown rice",
+      "green bell pepper (capsicum)",
+      "garlic",
+      "ginger",
+      "green chilli",
+      "spring onion greens",
+      "soy sauce",
+      "carrot",
+      "green beans",
+      "salt"
+    ]
+  },
+  {
+    "name": "Eggless Devil's Food Cake",
+    "cuisine": "Continental",
+    "time_mins": 110,
+    "veg/Non-veg": "veg",
+    "meal_type": "dessert",
+    "ingredients": [
+      "all purpose flour (maida)",
+      "cocoa powder",
+      "baking powder",
+      "flax seed powder (flax meal)",
+      "water",
+      "curd",
+      "vanilla extract",
+      "chocolate ganache",
+      "salt"
+    ]
+  },
+  {
+    "name": "Bengali Langcha With Mawa",
+    "cuisine": "Bengali",
+    "time_mins": 50,
+    "veg/Non-veg": "veg",
+    "meal_type": "dessert",
+    "ingredients": [
+      "milk powder",
+      "semolina (sooji/rava)",
+      "milk",
+      "baking soda",
+      "ghee",
+      "sugar",
+      "caster sugar",
+      "cardamom powder",
+      "pistachios"
+    ]
+  },
+  {
+    "name": "Kovakkai Podi Curry (Tamil Nadu Style Ivy Gourd Stir Fry)",
+    "cuisine": "Tamil Nadu",
+    "time_mins": 35,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "tindora (ivy gourd / kovakkai)",
+      "dry red chilli",
+      "coriander seeds",
+      "mustard seeds",
+      "curry leaves",
+      "asafoetida (hing)",
+      "salt"
+    ]
+  },
+  {
+    "name": "Biryani Masala Powder",
+    "cuisine": "Hyderabadi",
+    "time_mins": 10,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "coriander seeds",
+      "cardamom",
+      "cloves",
+      "cumin seeds",
+      "whole black pepper",
+      "mace",
+      "star anise",
+      "cinnamon",
+      "stone flower",
+      "large cardamom",
+      "bay leaves"
+    ]
+  },
+  {
+    "name": "Chicken Sausages With Baked Beans and Stir Fried Broccoli",
+    "cuisine": "Continental",
+    "time_mins": 40,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "chicken sausage",
+      "dry beans (cannellini or soya)",
+      "broccoli",
+      "tomato",
+      "cumin powder",
+      "red chilli powder",
+      "garlic cloves",
+      "virgin olive oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Crispy Chicken Dumplings (Chicken Pakoda)",
+    "cuisine": "Indian",
+    "time_mins": 35,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "boneless chicken",
+      "turmeric powder",
+      "red chilli powder",
+      "ginger garlic paste",
+      "gram flour (besan)",
+      "corn flour",
+      "eggs",
+      "curry leaves",
+      "salt"
+    ]
+  },
+  {
+    "name": "Turkish Chicken Gozleme (Stuffed Spinach Chicken Bread)",
+    "cuisine": "Middle Eastern",
+    "time_mins": 55,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "wheat flour",
+      "hung curd (greek yogurt)",
+      "chicken",
+      "spinach",
+      "tomato",
+      "mint leaves",
+      "coriander powder",
+      "cumin powder",
+      "paprika powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Moon Biscuits (Moon Shaped Baked Cookies)",
+    "cuisine": "Indian",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "butter (unsalted)",
+      "milk powder",
+      "vanilla extract",
+      "all purpose flour (maida)",
+      "sugar",
+      "baking powder"
+    ]
+  },
+  {
+    "name": "Andaman Style Steamed Garlic Prawns",
+    "cuisine": "Indian",
+    "time_mins": 40,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "dinner",
+    "ingredients": [
+      "prawns",
+      "garlic cloves",
+      "coriander leaves",
+      "sesame (gingelly) oil",
+      "soy sauce",
+      "black peppercorns",
+      "lemon",
+      "salt"
+    ]
+  },
+  {
+    "name": "Fruit Pachadi",
+    "cuisine": "South Indian",
+    "time_mins": 20,
+    "veg/Non-veg": "veg",
+    "meal_type": "side dish",
+    "ingredients": [
+      "fruit (pineapple)",
+      "yogurt",
+      "coconut",
+      "green chilli",
+      "mustard",
+      "jaggery",
+      "curry leaves",
+      "dry red peppers",
+      "turmeric powder",
+      "salt",
+      "oil",
+      "water"
+    ]
+  },
+  {
+    "name": "Aloo Matar Masala Khichdi",
+    "cuisine": "Indian",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "rice",
+      "potatoes",
+      "green peas (matar)",
+      "cumin powder",
+      "bay leaf",
+      "cardamom pods",
+      "black cardamom",
+      "coriander leaves",
+      "salt"
+    ]
+  },
+  {
+    "name": "Rock Toast (Semolina Bread Toast)",
+    "cuisine": "Indian",
+    "time_mins": 18,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "semolina (sooji)",
+      "curd",
+      "onion",
+      "green capsicum",
+      "green chilli",
+      "coriander leaves",
+      "black pepper powder",
+      "salt",
+      "sunflower oil"
+    ]
+  },
+  {
+    "name": "Potato Vindaloo (Spicy Goan Potato Curry)",
+    "cuisine": "Goan",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "potatoes",
+      "garlic cloves",
+      "shallots",
+      "kashmiri dry red chillies",
+      "mustard seeds",
+      "sunflower oil",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Aloo Potol Posto (Potato and Parwal in Poppy Seed Masala)",
+    "cuisine": "Bengali",
+    "time_mins": 60,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "potatoes",
+      "parwal (pointed gourd)",
+      "poppy seeds",
+      "coconut",
+      "green chillies",
+      "ginger",
+      "mustard oil",
+      "fennel seeds",
+      "dry red chilli",
+      "red chilli powder",
+      "sugar",
+      "cinnamon stick",
+      "salt"
+    ]
+  },
+  {
+    "name": "Aloo Bhey Ki Sabzi (Potato Lotus Stem Curry)",
+    "cuisine": "North Indian",
+    "time_mins": 45,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "potato",
+      "lotus stem",
+      "tomato",
+      "onion",
+      "ginger",
+      "coriander powder",
+      "red chilli powder",
+      "turmeric powder",
+      "asafoetida (hing)",
+      "coriander leaves",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Classic Grilled Tomato Cucumber Chutney Sandwich",
+    "cuisine": "Indian",
+    "time_mins": 15,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "wheat brown bread",
+      "tomato",
+      "cucumber",
+      "green chutney (coriander & mint)",
+      "tomato ketchup",
+      "chaat masala powder",
+      "black pepper powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Homemade Granola Mix With Oats and Wheat Flakes",
+    "cuisine": "Continental",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "oats",
+      "wheat flakes",
+      "dates (dried)",
+      "pumpkin seeds",
+      "pine nuts",
+      "dried raspberries",
+      "sunflower oil",
+      "nutmeg powder",
+      "vanilla extract"
+    ]
+  },
+  {
+    "name": "Baingan Sarson Ka Saag",
+    "cuisine": "North Indian",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "brinjal (baingan / eggplant)",
+      "mustard greens (sarson)",
+      "onion",
+      "ginger",
+      "garlic cloves",
+      "red chilli powder",
+      "amchur (dry mango powder)",
+      "garam masala powder",
+      "mustard oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Kalyana Veetu Senai Curry (South Indian Spicy Roasted Yam)",
+    "cuisine": "Tamil Nadu",
+    "time_mins": 60,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "elephant yam (suran / senai)",
+      "sambar powder",
+      "mustard seeds",
+      "asafoetida (hing)",
+      "coconut",
+      "red chilli powder",
+      "curry leaves",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Chettinad Thakkali Sadam (Chettinad Style Tomato Rice)",
+    "cuisine": "Chettinad",
+    "time_mins": 20,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "rice",
+      "tomato",
+      "garlic cloves",
+      "green chilli",
+      "ginger",
+      "mint leaves",
+      "coriander leaves",
+      "fennel seeds",
+      "cinnamon stick",
+      "red chilli powder",
+      "ghee",
+      "salt"
+    ]
+  },
+  {
+    "name": "Thai Yellow Coconut Curry Rice",
+    "cuisine": "Thai",
+    "time_mins": 75,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "jasmine rice",
+      "coconut milk",
+      "onion",
+      "garlic cloves",
+      "turmeric powder",
+      "jaggery",
+      "black peppercorns",
+      "cumin seeds",
+      "coriander seeds",
+      "thai basil leaves"
+    ]
+  },
+  {
+    "name": "Stuffed Bhindi With Paneer",
+    "cuisine": "North Indian",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "okra (bhindi)",
+      "paneer",
+      "tomato",
+      "onion",
+      "ginger",
+      "coriander powder",
+      "red chilli powder",
+      "turmeric powder",
+      "asafoetida",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Bael Ka Sharbat (Wood Apple Squash Drink)",
+    "cuisine": "North Indian",
+    "time_mins": 10,
+    "veg/Non-veg": "veg",
+    "meal_type": "beverage",
+    "ingredients": [
+      "wood apple (bael fruit)",
+      "jaggery or sugar",
+      "lemon",
+      "cumin powder",
+      "black salt",
+      "mint leaves",
+      "ice cubes",
+      "water"
+    ]
+  },
+  {
+    "name": "Raw Mango Murabba (Cinnamon Spiced Mango Jam)",
+    "cuisine": "Indian",
+    "time_mins": 35,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "raw mango",
+      "sugar",
+      "saffron strands",
+      "cinnamon powder"
+    ]
+  },
+  {
+    "name": "Karnataka Style Cluster Beans Chutney (Gorai Kai Kara)",
+    "cuisine": "Karnataka",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "cluster beans (gawar phali / kothavarangai)",
+      "white urad dal (split)",
+      "ginger",
+      "garlic cloves",
+      "peanuts (dry)",
+      "mustard seeds",
+      "asafoetida (hing)",
+      "salt"
+    ]
+  },
+  {
+    "name": "Kunafa With Mango Cottage Cheese Cream",
+    "cuisine": "Arab",
+    "time_mins": 70,
+    "veg/Non-veg": "veg",
+    "meal_type": "dessert",
+    "ingredients": [
+      "kunafa dough",
+      "paneer (cottage cheese)",
+      "mango pulp (puree)",
+      "heavy whipping cream",
+      "sugar",
+      "icing sugar",
+      "pistachios",
+      "dried rose petals",
+      "thandai masala",
+      "saffron strands",
+      "rose water"
+    ]
+  },
+  {
+    "name": "Spicy Tomato Rice (Thakkali Puliyogere)",
+    "cuisine": "South Indian",
+    "time_mins": 15,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "rice",
+      "tomato",
+      "cashew nuts or peanuts",
+      "mustard",
+      "dry red chilli",
+      "white urad dal",
+      "chickpea lentils",
+      "green chilli",
+      "bisi belle bath powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Ragi Semiya Upma (Ragi Millet Vermicelli Breakfast)",
+    "cuisine": "South Indian",
+    "time_mins": 50,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "ragi vermicelli",
+      "onion",
+      "white urad dal (split)",
+      "green chillies",
+      "mustard seeds",
+      "ghee",
+      "green peas",
+      "carrot",
+      "curry leaves",
+      "asafoetida (hing)",
+      "lemon juice",
+      "salt"
+    ]
+  },
+  {
+    "name": "Gongura Chicken Curry (Andhra Style)",
+    "cuisine": "Andhra",
+    "time_mins": 45,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "chicken",
+      "sorrel leaves (gongura)",
+      "tomato",
+      "ginger",
+      "garlic cloves",
+      "fennel seeds",
+      "sesame (gingelly) oil",
+      "dry red chillies",
+      "coriander seeds",
+      "turmeric powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Andhra Style Allam Pachadi (Ginger Chutney)",
+    "cuisine": "Andhra",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "ginger",
+      "tomato",
+      "coriander seeds",
+      "mustard",
+      "chana dal",
+      "white urad dal",
+      "dry red chillies",
+      "onion",
+      "asafoetida",
+      "curry leaves",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Pudina Khara Pongal (Rice and Lentils With Mint Leaves)",
+    "cuisine": "South Indian",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "rice",
+      "yellow moong dal (split)",
+      "mint leaves (pudina)",
+      "green chilli",
+      "ginger",
+      "cumin seeds",
+      "cashew nuts",
+      "ghee",
+      "asafoetida (hing)",
+      "coriander leaves",
+      "salt"
+    ]
+  },
+  {
+    "name": "Udupi Style Ash Gourd Coconut Curry",
+    "cuisine": "Udupi",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "ash gourd (white pumpkin)",
+      "coconut",
+      "dry red chillies",
+      "mustard seeds",
+      "tamarind water",
+      "jaggery",
+      "curry leaves",
+      "turmeric powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Mexican Style Black Bean Burrito",
+    "cuisine": "Mexican",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "black beans",
+      "spinach leaves",
+      "cheddar cheese",
+      "hung curd (greek yogurt)",
+      "rice (brown rice)",
+      "tomato",
+      "garlic cloves",
+      "spring onion greens",
+      "coriander leaves",
+      "tortilla wraps"
+    ]
+  },
+  {
+    "name": "Spicy Crunchy Masala Idli",
+    "cuisine": "South Indian",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "idli",
+      "tomato",
+      "onion",
+      "green bell pepper (capsicum)",
+      "tomato ketchup",
+      "red chilli powder",
+      "coriander leaves",
+      "mint leaves",
+      "turmeric powder",
+      "salt",
+      "oil"
+    ]
+  },
+  {
+    "name": "Cauliflower Leaves Chutney",
+    "cuisine": "South Indian",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "cauliflower leaves",
+      "tomato",
+      "white urad dal",
+      "garlic cloves",
+      "dry red chillies",
+      "mustard seeds (rye)",
+      "curry leaves",
+      "asafoetida",
+      "turmeric powder",
+      "salt",
+      "oil"
+    ]
+  },
+  {
+    "name": "Homemade Baked Beans",
+    "cuisine": "Fusion",
+    "time_mins": 120,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "dry beans (cannellini or soya)",
+      "tomato",
+      "onion",
+      "garlic cloves",
+      "cumin powder",
+      "black pepper",
+      "virgin olive oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Veg Chilli Cheese Burgers",
+    "cuisine": "Continental",
+    "time_mins": 55,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "potato",
+      "soy granules",
+      "cheese",
+      "burger buns",
+      "eggs",
+      "tomato",
+      "pickled jalapenos",
+      "onion",
+      "cumin powder",
+      "tabasco hot sauce",
+      "salt"
+    ]
+  },
+  {
+    "name": "Andhra Style Ingavu Chaaru (Asafoetida Flavored Tamarind Rasam)",
+    "cuisine": "Andhra",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "arhar dal (split toor dal)",
+      "tamarind water",
+      "asafoetida (hing)",
+      "mustard seeds",
+      "cumin seeds",
+      "curry leaves",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Bengali Style Fish in Tomato Gravy (Aar Macher Jhol)",
+    "cuisine": "Bengali",
+    "time_mins": 20,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "fish (aar / catfish)",
+      "tomato",
+      "ginger paste",
+      "mustard oil",
+      "cumin powder",
+      "coriander powder",
+      "bay leaves",
+      "coriander leaves",
+      "turmeric powder",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Saunf Aloo (Fennel Potato Curry)",
+    "cuisine": "Punjabi",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "potatoes",
+      "fennel seeds (saunf)",
+      "fresh cream or milk",
+      "red chilli powder",
+      "turmeric powder",
+      "coriander leaves",
+      "salt",
+      "oil"
+    ]
+  },
+  {
+    "name": "South Indian Onion Chutney",
+    "cuisine": "South Indian",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "onion",
+      "black urad dal (split)",
+      "cumin seeds",
+      "dry red chillies",
+      "curry leaves",
+      "tamarind paste",
+      "jaggery",
+      "mustard seeds (rye)",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Hariyali Egg Curry (In Coriander and Mint Gravy)",
+    "cuisine": "Indian",
+    "time_mins": 35,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "eggs",
+      "coriander leaves",
+      "mint leaves",
+      "green chillies",
+      "ginger",
+      "garlic cloves",
+      "bay leaf",
+      "onion",
+      "salt",
+      "oil"
+    ]
+  },
+  {
+    "name": "Lauki Raita (Grated Bottle Gourd Yogurt Salad)",
+    "cuisine": "Indian",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "side dish",
+    "ingredients": [
+      "bottle gourd (lauki)",
+      "cucumber",
+      "curd",
+      "green chilli",
+      "cumin powder",
+      "coriander leaves",
+      "salt"
+    ]
+  },
+  {
+    "name": "Homemade Tater Tots",
+    "cuisine": "Continental",
+    "time_mins": 60,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "potatoes",
+      "rice flour",
+      "all purpose flour (maida)",
+      "garlic powder",
+      "onion powder",
+      "red chilli powder",
+      "coriander leaves",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Chettinad Vegetable Pulao (Casserole)",
+    "cuisine": "Chettinad",
+    "time_mins": 60,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "rice (basmati)",
+      "carrot",
+      "green beans",
+      "garlic cloves",
+      "ginger",
+      "mint leaves",
+      "cinnamon",
+      "fennel",
+      "turmeric powder",
+      "red chilli powder",
+      "ghee"
+    ]
+  },
+  {
+    "name": "Garlic Amla Chutney (Lehsun Amla Chutney)",
+    "cuisine": "Tamil Nadu",
+    "time_mins": 15,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "amla (gooseberry)",
+      "garlic",
+      "mint",
+      "coriander",
+      "green chillies",
+      "urad dal",
+      "chana dal",
+      "cashew nuts",
+      "onion",
+      "curry leaves",
+      "mustard seeds (rye)",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Maharashtrian Kakdi Thalipeeth (Spiced Cucumber Flat Bread)",
+    "cuisine": "Maharashtrian",
+    "time_mins": 60,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "wheat flour",
+      "cucumber",
+      "garlic cloves",
+      "coriander leaves",
+      "cumin powder",
+      "red chilli powder",
+      "ghee",
+      "salt"
+    ]
+  },
+  {
+    "name": "Homemade Healthy Subway Sandwich With Beet and Sprout",
+    "cuisine": "Fusion",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "submarine bread",
+      "beetroot",
+      "tomato",
+      "hung curd (greek yogurt)",
+      "spring onion",
+      "coriander leaves",
+      "tabasco sauce",
+      "salt"
+    ]
+  },
+  {
+    "name": "Murungakkai Poriyal (South Indian Style Drumstick Stir Fry)",
+    "cuisine": "South Indian",
+    "time_mins": 45,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "drumstick (murungakkai)",
+      "coconut",
+      "mustard seeds",
+      "dry red chillies",
+      "curry leaves",
+      "green chillies",
+      "turmeric powder",
+      "coconut oil",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Kesar Mango Lassi (Saffron Mango Lassi)",
+    "cuisine": "Indian",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "beverage",
+    "ingredients": [
+      "mango pulp (puree)",
+      "curd",
+      "milk",
+      "saffron strands",
+      "almond (badam)",
+      "ice cubes"
+    ]
+  },
+  {
+    "name": "Chettinad Sweet Paniyaram",
+    "cuisine": "Chettinad",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "idli dosa batter",
+      "rice rava",
+      "coconut (grated)",
+      "jaggery",
+      "cardamom powder",
+      "water",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Mini Dal Samosa Curry",
+    "cuisine": "North Indian",
+    "time_mins": 35,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "mini samosas",
+      "tomato",
+      "cashew nuts",
+      "black cardamom",
+      "mace (javitri)",
+      "kashmiri red chilli powder",
+      "green chilli",
+      "coriander powder",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Spinach Garlic Bruschetta With Red Bell Pepper Sauce",
+    "cuisine": "Italian",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "baguette",
+      "spinach",
+      "garlic",
+      "cheddar cheese",
+      "tomato",
+      "onion",
+      "red bell pepper",
+      "tomato pasta sauce",
+      "black pepper powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Mini Dal Pakwan Chaat",
+    "cuisine": "Sindhi",
+    "time_mins": 65,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "all purpose flour (maida)",
+      "chana dal",
+      "green chutney",
+      "green chillies",
+      "onion",
+      "cumin seeds",
+      "turmeric powder",
+      "ajwain (carom seeds)",
+      "asafoetida (hing)",
+      "curry leaves",
+      "oil"
+    ]
+  },
+  {
+    "name": "Asian Style Sweet and Spicy Green Beans",
+    "cuisine": "Thai",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "side dish",
+    "ingredients": [
+      "green beans",
+      "roasted peanuts",
+      "soy sauce",
+      "rice wine vinegar",
+      "sesame (gingelly) oil",
+      "garlic cloves",
+      "thai chilli sauce",
+      "salt"
+    ]
+  },
+  {
+    "name": "Chinese Darsaan With Ice Cream",
+    "cuisine": "Chinese",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "dessert",
+    "ingredients": [
+      "all purpose flour (maida)",
+      "sugar",
+      "honey",
+      "sesame seeds",
+      "vanilla extract",
+      "baking powder",
+      "oil",
+      "water",
+      "ice cream"
+    ]
+  },
+  {
+    "name": "Sundakkai and Methi Leaves Sambar",
+    "cuisine": "South Indian",
+    "time_mins": 65,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "sundakkai (turkey berry)",
+      "fenugreek leaves (methi)",
+      "tomato",
+      "arhar dal (toor dal)",
+      "tamarind",
+      "mustard",
+      "dry red chilli",
+      "curry leaves",
+      "asafoetida",
+      "turmeric powder",
+      "coriander leaves",
+      "oil",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Cabbage, Spinach and Pomegranate Slaw With Lemon Dressing",
+    "cuisine": "Continental",
+    "time_mins": 15,
+    "veg/Non-veg": "veg",
+    "meal_type": "side dish",
+    "ingredients": [
+      "cabbage",
+      "spinach",
+      "pomegranate kernels",
+      "lemon juice",
+      "extra virgin olive oil",
+      "salt",
+      "pepper"
+    ]
+  },
+  {
+    "name": "Matar Samosa (Green Pea Samosa)",
+    "cuisine": "North Indian",
+    "time_mins": 55,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "all purpose flour (maida)",
+      "green peas (matar)",
+      "ghee",
+      "cumin seeds",
+      "red chilli powder",
+      "amchur (dry mango powder)",
+      "cinnamon powder",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Eggless Chocolate Cupcakes With Raspberry and Cream Cheese Frosting",
+    "cuisine": "Continental",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "dessert",
+    "ingredients": [
+      "all purpose flour (maida)",
+      "dark chocolate",
+      "cocoa powder",
+      "cream cheese",
+      "fresh raspberries",
+      "milk",
+      "salted butter",
+      "sugar",
+      "baking powder",
+      "baking soda",
+      "vanilla extract"
+    ]
+  },
+  {
+    "name": "Kerala Palada Pradhaman",
+    "cuisine": "Kerala",
+    "time_mins": 90,
+    "veg/Non-veg": "veg",
+    "meal_type": "dessert",
+    "ingredients": [
+      "ada",
+      "milk (full cream)",
+      "sugar",
+      "cardamom powder",
+      "ghee"
+    ]
+  },
+  {
+    "name": "Tindora Sambharo (Instant Tendli Pickle)",
+    "cuisine": "Gujarati",
+    "time_mins": 35,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "tindora (dondakaya / kovakkai)",
+      "red chilli powder",
+      "split methi seeds (methi kuria)",
+      "asafoetida (hing)",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Chettinad Style Chicken Roast",
+    "cuisine": "Chettinad",
+    "time_mins": 35,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "dinner",
+    "ingredients": [
+      "chicken leg pieces",
+      "garlic cloves",
+      "onion",
+      "coriander seeds",
+      "cumin seeds",
+      "black peppercorns",
+      "curry leaves",
+      "kalonji (onion nigella seeds)",
+      "tamarind paste",
+      "jaggery",
+      "ghee"
+    ]
+  },
+  {
+    "name": "Palakottai Kuzhambu (Kongunad Style Jackfruit Seeds Curry)",
+    "cuisine": "Tamil Nadu",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "jackfruit seeds",
+      "tomato",
+      "garlic cloves",
+      "mustard seeds",
+      "tamarind water",
+      "asafoetida (hing)",
+      "curry leaves",
+      "coriander leaves",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Baingan Bharta (Roasted Brinjal Bharta)",
+    "cuisine": "Punjabi",
+    "time_mins": 60,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "brinjal (eggplant / baingan)",
+      "tomato",
+      "onion",
+      "green chillies",
+      "ginger",
+      "turmeric powder",
+      "red chilli powder",
+      "coriander powder",
+      "coriander leaves",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Kesar Chai (Saffron Flavored Indian Tea)",
+    "cuisine": "North Indian",
+    "time_mins": 10,
+    "veg/Non-veg": "veg",
+    "meal_type": "beverage",
+    "ingredients": [
+      "tea leaves",
+      "saffron strands",
+      "milk",
+      "water"
+    ]
+  },
+  {
+    "name": "Pacha Manga Pachadi (Tamil Nadu Raw Mango Pachadi)",
+    "cuisine": "Tamil Nadu",
+    "time_mins": 35,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "raw mango",
+      "tamarind water",
+      "jaggery",
+      "mustard",
+      "dry red chillies",
+      "curry leaves",
+      "asafoetida",
+      "turmeric powder",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Kodava Mudi Chekke Barthad (Raw Jackfruit and Black Chickpea Stir Fry)",
+    "cuisine": "Coorg",
+    "time_mins": 55,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "raw jackfruit",
+      "kala chana (brown chickpeas)",
+      "garlic cloves",
+      "ginger",
+      "tomato",
+      "coconut",
+      "tamarind water",
+      "mustard seeds",
+      "curry leaves",
+      "dry red chillies",
+      "cinnamon stick"
+    ]
+  },
+  {
+    "name": "Whole Wheat Crepe With Herbed Vegetables",
+    "cuisine": "Continental",
+    "time_mins": 55,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "whole wheat flour",
+      "broccoli",
+      "red bell pepper (capsicum)",
+      "onion",
+      "parsley leaves",
+      "cheese spread (flavoured)",
+      "italian herbs",
+      "salt"
+    ]
+  },
+  {
+    "name": "Makki and Methi Roti",
+    "cuisine": "Punjabi",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "makki ka atta (yellow corn meal flour)",
+      "fenugreek leaves (methi)",
+      "ajwain (carom seeds)",
+      "kashmiri red chilli powder",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Cabbage and Carrot Sambharo (Gujarati Vegetable Stir Fry)",
+    "cuisine": "Gujarati",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "side dish",
+    "ingredients": [
+      "cabbage",
+      "carrot",
+      "green bell pepper (capsicum)",
+      "mustard seeds",
+      "asafoetida (hing)",
+      "curry leaves",
+      "turmeric powder",
+      "lemon juice",
+      "sugar",
+      "salt",
+      "oil"
+    ]
+  },
+  {
+    "name": "Whole Wheat Pita Bread",
+    "cuisine": "Continental",
+    "time_mins": 70,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "whole wheat flour",
+      "all purpose flour (maida)",
+      "dry yeast",
+      "virgin olive oil",
+      "sugar",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Andhra Style Tamati Pachadi (Tomato Chutney)",
+    "cuisine": "Andhra",
+    "time_mins": 75,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "tomato",
+      "dry red chillies",
+      "garlic cloves",
+      "mustard seeds",
+      "methi seeds (fenugreek seeds)",
+      "red chilli powder",
+      "tamarind paste",
+      "turmeric powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Herbed Brown Rice",
+    "cuisine": "Continental",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "brown rice",
+      "rosemary",
+      "oregano",
+      "red chilli flakes",
+      "garlic",
+      "onion",
+      "oil",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Rajasthani Khooba Roti",
+    "cuisine": "Rajasthani",
+    "time_mins": 45,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "whole wheat flour",
+      "ghee",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Peerkangai Thogayal (Ridge Gourd Peel Chutney)",
+    "cuisine": "South Indian",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "ridge gourd skin (turai / peerkangai)",
+      "white urad dal (split)",
+      "dry red chillies",
+      "mustard seeds",
+      "curry leaves",
+      "oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Dalia Pakora (Broken Wheat Pakora)",
+    "cuisine": "Indian",
+    "time_mins": 25,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "broken wheat (dalia)",
+      "green chilli",
+      "turmeric powder",
+      "eno fruit salt",
+      "coriander leaves",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Paneer Tikka Kathi Roll",
+    "cuisine": "Bengali",
+    "time_mins": 60,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "paneer",
+      "wheat flour",
+      "hung curd (greek yogurt)",
+      "ginger",
+      "garlic cloves",
+      "gram flour (besan)",
+      "mint leaves",
+      "chaat masala powder",
+      "turmeric powder",
+      "ghee",
+      "salt"
+    ]
+  },
+  {
+    "name": "Pan Fried Rice Balls Filled With Cheese",
+    "cuisine": "Continental",
+    "time_mins": 65,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "jasmine rice",
+      "mozzarella cheese",
+      "parmesan cheese",
+      "eggs",
+      "sweet corn",
+      "onion",
+      "parsley leaves",
+      "butter (unsalted)",
+      "virgin olive oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Spicy Seafood Stew Casserole With Tomatoes and Lime",
+    "cuisine": "South Indian",
+    "time_mins": 65,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "dinner",
+    "ingredients": [
+      "basa fish fillet",
+      "baby potatoes",
+      "carrots",
+      "tomato",
+      "red chillies",
+      "paprika powder",
+      "cumin powder",
+      "coriander leaves",
+      "lemon juice",
+      "virgin olive oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Spicy Chilli Garlic Noodles",
+    "cuisine": "Asian",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "noodles",
+      "garlic cloves",
+      "dry red chillies",
+      "soy sauce",
+      "white vinegar",
+      "green bell pepper (capsicum)",
+      "onion",
+      "tomato ketchup",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Chanar Dalna (Bengali Style Paneer and Potato Gravy)",
+    "cuisine": "Bengali",
+    "time_mins": 75,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "paneer",
+      "potato",
+      "tomato",
+      "ginger",
+      "bay leaf",
+      "dry red chilli",
+      "panch phoran masala",
+      "red chilli powder",
+      "sugar",
+      "salt",
+      "oil"
+    ]
+  },
+  {
+    "name": "Cheesy Garlic Broccoli Nuggets",
+    "cuisine": "Indian",
+    "time_mins": 35,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "broccoli",
+      "mozzarella cheese",
+      "whole wheat bread crumbs",
+      "corn flour",
+      "cheesy garlic mayonnaise",
+      "garlic oregano butter",
+      "salt"
+    ]
+  },
+  {
+    "name": "Bengali Mooli Aloo Ki Sabzi (Radish and Potato Vegetable)",
+    "cuisine": "Bengali",
+    "time_mins": 35,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "radish (mooli)",
+      "potato",
+      "mustard oil",
+      "mustard seeds",
+      "kalonji (onion nigella seeds)",
+      "green chilli",
+      "kasundi mustard sauce",
+      "turmeric powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Beetroot Sambar",
+    "cuisine": "South Indian",
+    "time_mins": 55,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "beetroot (chakundar)",
+      "arhar dal (toor dal)",
+      "tamarind water",
+      "tomato",
+      "mustard",
+      "dry red chilli",
+      "curry leaves",
+      "asafoetida",
+      "sesame oil",
+      "coriander leaves",
+      "salt"
+    ]
+  },
+  {
+    "name": "Kaddu Palak Roti (Pumpkin Spinach Flat Bread)",
+    "cuisine": "North Indian",
+    "time_mins": 35,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "pumpkin (kaddu)",
+      "spinach",
+      "wheat flour",
+      "cumin seeds",
+      "red chilli powder",
+      "turmeric powder",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Iranian Baida Curry",
+    "cuisine": "Middle Eastern",
+    "time_mins": 40,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "eggs",
+      "garlic cloves",
+      "ginger",
+      "onion",
+      "coconut",
+      "poppy seeds",
+      "dry red chilli",
+      "coriander leaves",
+      "coriander powder",
+      "jaggery",
+      "salt"
+    ]
+  },
+  {
+    "name": "Vegan Chickpea Omelette (Spiced Chickpea Flour Pancakes)",
+    "cuisine": "North Indian",
+    "time_mins": 50,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "gram flour (besan)",
+      "tomato",
+      "ginger",
+      "green chillies",
+      "garlic cloves",
+      "coriander leaves",
+      "ajwain (carom seeds)",
+      "asafoetida (hing)",
+      "sunflower oil",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Ulundu Kozhukattai (Urad Dal Modak / Uppu Kozhukattai)",
+    "cuisine": "Maharashtrian",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "snack",
+    "ingredients": [
+      "white urad dal (whole)",
+      "sesame (gingelly) oil",
+      "ginger",
+      "mustard seeds",
+      "curry leaves",
+      "asafoetida (hing)",
+      "red chilli",
+      "sunflower oil",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Singapore Style Chicken Layered Fried Rice",
+    "cuisine": "Asian",
+    "time_mins": 75,
+    "veg/Non-veg": "non-veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "carrot",
+      "onion",
+      "green chillies",
+      "spring onion greens",
+      "chinese 5 spice powder",
+      "cumin powder",
+      "white pepper powder",
+      "black pepper powder",
+      "sunflower oil"
+    ]
+  },
+  {
+    "name": "Tofu Pulao",
+    "cuisine": "Indian",
+    "time_mins": 65,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "rice",
+      "tofu",
+      "capsicum (green, red, yellow)",
+      "tomato",
+      "ginger garlic paste",
+      "cumin seeds",
+      "coriander powder",
+      "turmeric powder",
+      "red chilli powder",
+      "ghee",
+      "salt"
+    ]
+  },
+  {
+    "name": "Masala Sandwich With Rocket Leaves",
+    "cuisine": "Fusion",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "breakfast",
+    "ingredients": [
+      "french bread or rye bread",
+      "paneer",
+      "tomato",
+      "rocket leaves",
+      "green bell pepper (capsicum)",
+      "ginger",
+      "coriander leaves",
+      "pav bhaji masala",
+      "salt"
+    ]
+  },
+  {
+    "name": "Tomato Relish",
+    "cuisine": "Continental",
+    "time_mins": 30,
+    "veg/Non-veg": "veg",
+    "meal_type": "condiment",
+    "ingredients": [
+      "tomatoes",
+      "onion",
+      "garlic cloves",
+      "red wine vinaigrette",
+      "dijon mustard",
+      "virgin olive oil",
+      "black pepper powder",
+      "salt"
+    ]
+  },
+  {
+    "name": "Dubuk Vade (Khandeshi Gram Flour Dumpling Curry)",
+    "cuisine": "Maharashtrian",
+    "time_mins": 45,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "gram flour (besan)",
+      "coconut",
+      "onion",
+      "garlic cloves",
+      "coriander leaves",
+      "red chilli powder",
+      "turmeric powder",
+      "cumin seeds",
+      "salt"
+    ]
+  },
+  {
+    "name": "Radish Soup",
+    "cuisine": "Indian",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "dinner",
+    "ingredients": [
+      "radish (mooli / mullangi)",
+      "coriander leaves",
+      "black pepper powder",
+      "salt",
+      "water"
+    ]
+  },
+  {
+    "name": "Mango Donut Cake With Chocolate Glaze",
+    "cuisine": "Continental",
+    "time_mins": 51,
+    "veg/Non-veg": "veg",
+    "meal_type": "dessert",
+    "ingredients": [
+      "all purpose flour (maida)",
+      "mango pulp (puree)",
+      "dark chocolate",
+      "cocoa powder",
+      "sugar",
+      "baking powder",
+      "baking soda",
+      "vanilla extract",
+      "salt"
+    ]
+  },
+  {
+    "name": "Matar Paneer Kachori Korma (Green Peas and Paneer Kachori Curry)",
+    "cuisine": "North Indian",
+    "time_mins": 80,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "all purpose flour (maida)",
+      "paneer",
+      "green peas (matar)",
+      "tomato",
+      "onion",
+      "cumin seeds",
+      "coriander powder",
+      "turmeric powder",
+      "ajwain (carom seeds)",
+      "sunflower oil",
+      "fresh cream",
+      "coriander leaves",
+      "salt"
+    ]
+  },
+  {
+    "name": "Zucchini Roll Up Lasagne",
+    "cuisine": "Continental",
+    "time_mins": 65,
+    "veg/Non-veg": "veg",
+    "meal_type": "dinner",
+    "ingredients": [
+      "green zucchini",
+      "mozzarella cheese",
+      "tomato",
+      "red bell pepper (capsicum)",
+      "onion",
+      "rosemary",
+      "black peppercorns",
+      "virgin olive oil",
+      "sugar",
+      "salt"
+    ]
+  },
+  {
+    "name": "Thengai Sadam (South Indian Coconut Rice)",
+    "cuisine": "South Indian",
+    "time_mins": 60,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "rice",
+      "fresh coconut (grated)",
+      "mustard seeds",
+      "raw peanuts",
+      "white urad dal (split)",
+      "green chillies",
+      "ginger",
+      "curry leaves",
+      "coconut oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Karwar Style Ambade Udid Methi (Hog Plum Curry)",
+    "cuisine": "Coastal Karnataka",
+    "time_mins": 50,
+    "veg/Non-veg": "veg",
+    "meal_type": "lunch",
+    "ingredients": [
+      "hog plum (amtekai / ambade)",
+      "coconut",
+      "coriander seeds",
+      "dry red chilli",
+      "whole black peppercorns",
+      "bitter gourd (karela)",
+      "raw rice",
+      "asafoetida (hing)",
+      "sunflower oil",
+      "salt"
+    ]
+  },
+  {
+    "name": "Roasted Cauliflower",
+    "cuisine": "South Indian",
+    "time_mins": 40,
+    "veg/Non-veg": "veg",
+    "meal_type": "side dish",
+    "ingredients": [
+      "cauliflower",
+      "anardana powder (pomegranate seed powder)",
+      "extra virgin olive oil",
+      "black pepper powder",
+      "red chilli powder",
+      "fresh herbs (basil or choice)",
+      "salt"
+    ]
+  }
+]
